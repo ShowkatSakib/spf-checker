@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>SPF Checker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<div class="container">
+  <h1>SPF Checker</h1>
+
+  <form id="spfForm">
+    <input type="text" id="domainInput" placeholder="Enter domain (example.com)" required />
+    <button type="submit">Check SPF</button>
+  </form>
+
+  <div id="loading" class="hidden">Checking DNS records...</div>
+  <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+
+</html>

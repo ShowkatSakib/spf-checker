@@ -1,0 +1,55 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.container {
+  max-width: 600px;
+  margin: 60px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 6px;
+}
+
+h1 {
+  text-align: center;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+}
+
+button {
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+#result {
+  margin-top: 20px;
+}
+
+.error {
+  color: red;
+}
+
+.spf-record {
+  background: #eef;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
+
+.highlight {
+  color: #0b5ed7;
+  font-weight: bold;
+}
+
+.hidden {
+  display: none;
+}
